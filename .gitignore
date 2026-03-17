@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.*.swp
+.*.swo
+*~
+.DS_Store
+
+# Project specific
+*.db
+*.cache
+*.log
+logs/
+.env
+scraping_state.db
+reviews.db
+labeling_checkpoint.json
+lcf_atepc.*.cache
+checkpoints/
+best_old/
+data_raw/
+data_filtered/
+
+# Data directories
+data/
+models/
+
+# Model files (large files)
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Documentation
+docs/_build/

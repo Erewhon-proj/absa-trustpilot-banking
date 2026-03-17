@@ -1,0 +1,34 @@
+# Model Configuration for PyABSA Training
+
+model:
+  name: "BERT-Italian-ABSA"
+  architecture: "LCF-ATEPC"
+  pretrained_model: "dbmdz/bert-base-italian-xxl-cased"
+
+dataset:
+  path: "data/final/atepc/banche_italiane"
+  train_file: "banche_italiane.train.dat.atepc"
+  valid_file: "banche_italiane.valid.dat.atepc"
+  test_file: "banche_italiane.test.dat.atepc"
+
+training:
+  num_epochs: 10
+  batch_size: 8
+  learning_rate: 2.0e-5
+  max_seq_length: 256
+  warmup_steps: 50
+  patience: 3
+  dropout: 0.3
+  gradient_accumulation_steps: 2
+  use_amp: true
+  seed: 42
+
+lcf:
+  fusion_method: "cdw"  # Context Fusion Method
+  srd: 3               # Syntactic Relative Distance
+  window: "lr"         # Local Context Window
+
+paths:
+  checkpoints: "models/recovery_checkpoints"
+  inference: "models/best_models"
+  logs: "logs"
